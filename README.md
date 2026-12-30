@@ -60,7 +60,7 @@
 - **Αποτέλεσμα δοκιμής:** Τα `Bytes Out` στον `Ethernet 3` αυξήθηκαν κατά **+4.112 bytes** (από `52211` σε `56323`, δηλαδή 4 πακέτα x 1.028 bytes: `1000` δεδομένα + `8` ICMP + `20` IPv4), ενώ τα `Bytes In` έμειναν σταθερά στα `2781` (**+0 bytes**), με `100% packet loss`. Αντίστοιχα, στον FortiClient (`Lab_IPsec`, `Duration 00:09:59`) καταγράφηκαν `Bytes Sent: 7.5 KB` και `Bytes Received: 0 KB`.
 
 <!-- ΣΥΡΕ ΕΔΩ: εικόνα (2)_2.png (FortiClient Connected, 0 KB Received / 7.5 KB Sent) -->
-<img alt="05-forticlient-connected" src="PUT_GITHUB_IMAGE_URL_HERE" 
+<img alt="05-forticlient-connected" src="PUT_GITHUB_IMAGE_URL_HERE"/>
   <img width="1750" height="1392" alt="05-forticlient-connected" src="https://github.com/user-attachments/assets/d13f17c2-fae6-4d92-8035-956d06340fb7" />
 
 
