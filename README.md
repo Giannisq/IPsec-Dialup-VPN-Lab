@@ -16,6 +16,8 @@
 
 <!-- ΣΥΡΕ ΕΔΩ: εικόνα_2.png (02-forticlient-version.png) -->
 <img alt="02-forticlient-version" src="PUT_GITHUB_IMAGE_URL_HERE" />
+<img width="1750" height="1398" alt="FortiClient" src="https://github.com/user-attachments/assets/e9986267-c8ba-448e-8532-095b7510bcd2" />
+
 
 ## Ρύθμιση IPsec Tunnel & Πολιτικές Firewall
 
