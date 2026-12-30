@@ -66,6 +66,8 @@
 
 <!-- ΣΥΡΕ ΕΔΩ: εικόνα (1)_5.png (neighbor 10.10.100.11 Stale) -->
 <img alt="06-ethernet3-neighbor-stale" src="PUT_GITHUB_IMAGE_URL_HERE" />
+<img width="1224" height="488" alt="06-ethernet3-neighbor-stale" src="https://github.com/user-attachments/assets/086bfd03-f017-41b1-9878-25acebce94a1" />
+
 
 
 
